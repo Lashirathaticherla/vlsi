@@ -1,0 +1,98 @@
+$date
+	Tue Dec 29 21:51:36 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module router_demux_tb $end
+$var wire 1 ! err $end
+$var wire 8 " data_out_2 [7:0] $end
+$var wire 8 # data_out_1 [7:0] $end
+$var wire 8 $ data_out_0 [7:0] $end
+$var reg 1 % clk $end
+$var reg 8 & data_in [7:0] $end
+$var reg 1 ' pkt_valid $end
+$var reg 1 ( rst_n $end
+$scope module uut $end
+$var wire 1 % clk $end
+$var wire 8 ) data_in [7:0] $end
+$var wire 1 ' pkt_valid $end
+$var wire 1 ( rst_n $end
+$var reg 8 * data_out_0 [7:0] $end
+$var reg 8 + data_out_1 [7:0] $end
+$var reg 8 , data_out_2 [7:0] $end
+$var reg 1 ! err $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 ,
+b0 +
+b0 *
+b0 )
+0(
+0'
+b0 &
+0%
+b0 $
+b0 #
+b0 "
+0!
+$end
+#5000
+1%
+#10000
+0%
+#15000
+1%
+1(
+#20000
+b10100100 &
+b10100100 )
+1'
+0%
+#25000
+b10100100 $
+b10100100 *
+1%
+#30000
+b11001001 &
+b11001001 )
+0%
+#35000
+b11001001 #
+b11001001 +
+1%
+#40000
+b1111110 &
+b1111110 )
+0%
+#45000
+b1111110 "
+b1111110 ,
+1%
+#50000
+b11110011 &
+b11110011 )
+0%
+#55000
+1!
+1%
+#60000
+0'
+0%
+#65000
+1%
+#70000
+0%
+#75000
+1%
+#80000
+0%
